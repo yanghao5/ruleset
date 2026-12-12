@@ -1,0 +1,10 @@
+payload:
+    - DOMAIN-SUFFIX,fxltsbl.com # 中国移动
+    - DOMAIN-SUFFIX,zzhc.vnet.cn # 中国电信
+    - DOMAIN-SUFFIX,typdm.tydevice.com # 中国电信
+    - DOMAIN-SUFFIX,dm.wo.com.cn # 中国联通
+    - DOMAIN-SUFFIX,umeng.com
+    - DOMAIN-SUFFIX,umengcloud.com
+    - DOMAIN-SUFFIX,cnzz.com
+    - DOMAIN-SUFFIX,dratio.com
+    - DOMAIN-SUFFIX,itsdata.map.baidu.com
